@@ -5,10 +5,13 @@ import '../styles/home.css';
 import { withBase } from '../lib/base';
 import { poradyBody, modals } from '../lib/blocks';
 import { graph, person, website, dungeonhub } from '../lib/seo';
+import { posts } from '../lib/posts';
+const LIVE = new Set(posts.map((p: any) => p.slug));
 const site = Astro.site ?? new URL('https://mikolajborawski.pl');
 const ld = graph(website(site), person(site), dungeonhub(site));
-const html = withBase(markup.replace('<!--PORADY-->', poradyBody()).replace('<!--MODALS-->', modals(false)));
+const live = markup.replace(/\s*<a href="\/porady\/([a-z0-9-]+)\/" class="card"[\s\S]*?<\/a>/g, (m: string, slug: string) => (LIVE.has(slug) ? m : ''));
+const html = withBase(live.replace('<!--PORADY-->', poradyBody()).replace('<!--MODALS-->', modals(false)));
 ---
-<BaseLayout title="Mikołaj Borawski · Częstochowa" description="Mikołaj Borawski, 21 lat, Częstochowa. Patrzę miastu na ręce: jawne finanse, Kiedrzyn, bezpieczeństwo w sieci. Napisz albo zadzwoń." lang="pl" mountName="home" preloadImage={true} alternates={{ pl: "/", en: "/en/" }} type="profile" jsonLd={ld}>
+<BaseLayout title="Mikołaj Borawski · Częstochowa" description="Mikołaj Borawski, 21 lat, Częstochowa. Głos młodych: bezpieczeństwo w sieci, jawne finanse, sprawy Częstochowy. Napisz albo zadzwoń." lang="pl" mountName="home" preloadImage={true} alternates={{ pl: "/", en: "/en/" }} type="profile" jsonLd={ld}>
   <Fragment set:html={html} />
 </BaseLayout>
