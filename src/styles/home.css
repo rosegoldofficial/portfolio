@@ -109,3 +109,8 @@ html.rv-on .rv.in .kp-stag > :nth-child(4){transition-delay:.24s}
 html.rv-on .rv.in .kp-stag > :nth-child(n+5){transition-delay:.32s}
 .rv.in .kp-stag > *:hover{transition-delay:0s !important}
 @media (prefers-reduced-motion: reduce){html.rv-on .rv:not(.in) .kp-stag > *{opacity:1;transform:none}}
+
+.kp-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .45s}
+.kp-card:hover{transform:translateY(-4px);border-color:var(--accent-line) !important;box-shadow:0 24px 60px -34px var(--acc)}
+.kp-vote{transition:border-color .25s,transform .25s}.kp-vote:not(:disabled):hover{border-color:var(--accent) !important;transform:translateY(-2px)}.kp-vote:disabled{cursor:default}
+.kp-ok:not([hidden]),.kp-vote-ok:not([hidden]){animation:kpIn .4s ease both}@keyframes kpIn{from{opacity:0;transform:translateY(-6px)}}
