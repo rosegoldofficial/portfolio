@@ -61,38 +61,7 @@ const modal = (m: ModalDef) => `
 
 const ul = (items: string[]) => `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>`;
 
-export const PROGRAM: ModalDef[] = [
-  {
-    id: 'm-mrm', kicker: '01 · od tego zacznę', title: 'Młodzieżowa Rada bez polityki',
-    lead: 'Młodzieżowa Rada Miasta ma być głosem uczniów i studentów z Częstochowy, a nie przedsionkiem partii. Dziś wielu młodych nawet nie wie, że jest nabór.',
-    blocks: [
-      { h: 'Dlaczego', body: '<p>Rada młodzieżowa może opiniować sprawy, które dotyczą młodych: komunikację, szkoły, miejsca do spędzania czasu. Działa dobrze tylko wtedy, gdy trafiają do niej ludzie z różnych szkół i środowisk, a nie z jednego klucza.</p>' },
-      { h: 'Co zrobię', body: ul(['złożę propozycję zmian w statucie: jawny nabór ogłaszany w każdej szkole i w sieci, z prostym formularzem', 'zaproponuję, żeby opinie rady były dołączane do uchwał, które dotyczą młodych', 'będę pytał radę o zdanie, zanim zagłosuję w sprawach młodzieży']) },
-      { h: 'Jak to sprawdzisz', body: '<p>Terminy naboru, skład rady i jej opinie powinny być na stronie miasta. Będę o nich pisał tutaj, z linkami do dokumentów.</p>' }
-    ],
-    cta: { label: 'Masz pomysł? Napisz', href: '#zapytaj' }
-  },
-  {
-    id: 'm-finanse', kicker: '02 · od tego zacznę', title: 'Jawne finanse miasta',
-    lead: 'Każda złotówka z budżetu miasta to pieniądze mieszkańców. Powinieneś móc sprawdzić, na co poszła, bez pisania wniosków i czekania 14 dni.',
-    blocks: [
-      { h: 'Dlaczego', body: '<p>Najważniejsze decyzje zapadają na komisjach rady, zanim trafią na sesję. Sesje są nagrywane, komisje często nie, a protokoły bywają trudne do znalezienia.</p>' },
-      { h: 'Co zrobię', body: ul(['złożę wniosek o nagrywanie i publikowanie posiedzeń komisji, tak jak sesji', 'będę domagał się publikowania protokołów komisji w BIP w stałym terminie', 'opublikuję tutaj, jak głosuję i dlaczego']) },
-      { h: 'Jak to sprawdzisz', body: '<p>Nagrania i protokoły będą publiczne albo zobaczysz tu odpowiedź, dlaczego ich nie ma. Każdy mój wniosek wrzucę z datą złożenia.</p>' }
-    ],
-    cta: { label: 'Zapytaj o konkretny wydatek', href: '#zapytaj' }
-  },
-  {
-    id: 'm-osiedla', kicker: '03 · od tego zacznę', title: 'Bezpieczne osiedla',
-    lead: 'Ciemny chodnik, przejście, na którym kierowcy nie widzą pieszych, przepełniony kosz. Małe rzeczy, które decydują, czy dobrze się mieszka.',
-    blocks: [
-      { h: 'Dlaczego', body: '<p>Na Kiedrzynie wiele spraw ciągnie się latami, bo nikt ich nie zgłasza do końca. Drogi i przejścia należą do Miejskiego Zarządu Dróg, więc zgłoszenie musi trafić tam, a potem trzeba pilnować odpowiedzi.</p>' },
-      { h: 'Co zrobię', body: ul(['zgłoszę do MZD brakujące oświetlenie i niebezpieczne przejścia, które wskażą mieszkańcy', 'będę wnioskował o dodatkowe kosze tam, gdzie się przepełniają', 'każde zgłoszenie opublikuję tutaj z datą i odpowiedzią urzędu']) },
-      { h: 'Jak to sprawdzisz', body: '<p>Każde zgłoszenie dostanie tu swój wpis: co zgłosiłem, kiedy i co odpowiedział MZD. Bez odpowiedzi też to zobaczysz.</p>' }
-    ],
-    cta: { label: 'Zgłoś miejsce na osiedlu', href: '#zapytaj' }
-  }
-];
+
 
 export const POZA: ModalDef[] = [
   {
@@ -132,4 +101,4 @@ export const POZA: ModalDef[] = [
   }
 ];
 
-export const modals = (withProgram = true) => (withProgram ? PROGRAM.concat(POZA) : POZA).map(modal).join("");
+export const modals = (_withProgram = false) => POZA.map(modal).join("");
