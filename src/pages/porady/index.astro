@@ -2,7 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import '../../styles/home.css';
 import { page, section } from '../../lib/page';
-const html = page([section('porady'), section('quiz'), section('rodzice'), section('obserwuj')]);
+
+const html = page('/porady/', [section('porady'), section('quiz'), section('rodzice'), section('obserwuj')]);
 ---
 <BaseLayout title="Bezpiecznie w sieci · porady · Mikołaj Borawski" description="Krótkie porady dla mieszkańców Częstochowy: jak nie dać się oszukać przez telefon, SMS i internet. Do tego quiz i porady dla rodziców." lang="pl" mountName="home" preloadImage={false}>
   <Fragment set:html={html} />

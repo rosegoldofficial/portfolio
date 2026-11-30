@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/home.css';
+import { page, section } from '../../lib/page';
+import referendum from '../../sections/strony/referendum.html?raw';
+const html = page('/miasto/', [section('rada'), referendum]);
+---
+<BaseLayout title="Miasto · jak działa rada i referendum · Mikołaj Borawski" description="Jak działa Rada Miasta Częstochowy w 2 minuty i jak doszło do referendum w 2026 roku." lang="pl" mountName="home" preloadImage={false}>
+  <Fragment set:html={html} />
+</BaseLayout>
