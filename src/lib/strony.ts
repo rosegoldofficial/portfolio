@@ -28,15 +28,25 @@ const kafel = (href: string, k: string, t: string, l: string, go: string) => `
 export function najnowsze() {
   const a = [...akt].sort((x, y) => y.date.localeCompare(x.date))[0];
   const p = [...posts].sort((x, y) => +new Date(y.date) - +new Date(x.date))[0];
-  const k: string[] = [];
-  if (a) k.push(kafel(`/aktualnosci/${a.slug}/`, `aktualności · ${pl(a.date)}`, a.title, a.lead, 'Czytaj'));
-  if (p) k.push(kafel(`/porady/${p.slug}/`, `porada · ${pl(p.date)}`, p.title, p.lead || p.card, 'Czytaj'));
+  const big = a ? `
+      <a href="/aktualnosci/${a.slug}/" class="nw-big">
+        <img src="/og/aktualnosci/${a.slug}.jpg" alt="${esc(a.title)}" width="1200" height="630" loading="lazy">
+        <span class="nw-k" style="display: flex; justify-content: space-between">aktualności · ${pl(a.date)}<span class="nw-go" style="margin: 0">Czytaj wpis →</span></span>
+      </a>` : '';
+  const side = p ? `
+      <a href="/porady/${p.slug}/" class="nw-side">
+        <span class="nw-k">nowa porada · ${pl(p.date)}</span>
+        <span class="nw-t">${esc(p.title)}</span>
+        <span class="nw-l">${esc(p.lead || p.card)}</span>
+        <span class="nw-go">Czytaj poradę →</span>
+      </a>` : '';
+  const k = [big + side];
   return `<section id="najnowsze" class="rv" style="padding: 0 64px 96px; display: flex; flex-direction: column; gap: 28px">
     <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
       <div style="display: flex; flex-direction: column; gap: 10px"><span style="${MONO}; color: var(--accent-text)">~/najnowsze</span><h2 style="margin: 0; font-weight: 600; font-size: 56px; line-height: 1.02; letter-spacing: -0.04em">Co nowego</h2></div>
       <a href="/aktualnosci/" style="color: var(--accent-text); text-decoration: none">Wszystkie wpisy →</a>
     </div>
-    <div class="kp-stag duo" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">${k.join('')}
+    <div class="nw">${k.join('')}
     </div>
   </section>`;
 }
@@ -79,23 +89,23 @@ export function galeria() {
     : '';
   return `<section id="galeria" class="rv" style="padding: 0 64px 96px; display: flex; flex-direction: column; gap: 28px">
     <div style="display: flex; flex-direction: column; gap: 10px"><span style="${MONO}; color: var(--accent-text)">~/os-czasu</span><h2 style="margin: 0; font-weight: 600; font-size: 56px; line-height: 1.02; letter-spacing: -0.04em">Po drodze</h2></div>
-    <ol class="kp-stag" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">${LATA.map(([r, t]) => `
-      <li class="card" style="border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; background: var(--surface); display: flex; flex-direction: column; gap: 8px"><span style="${MONO}; color: var(--accent-text)">${r}</span><span style="font-size: 17px; line-height: 1.45">${esc(t)}</span></li>`).join('')}
+    <ol class="tl">${LATA.map(([r, t], i) => `
+      <li class="tl-i${i === LATA.length - 1 ? ' tl-now' : ''}"><span class="tl-y">${r}</span><span class="tl-d" aria-hidden="true"></span><span class="tl-t">${esc(t)}</span></li>`).join('')}
     </ol>${fotki}
   </section>`;
 }
 
 export function zlecenia() {
   const subj = encodeURIComponent('Zlecenie: grafika / wideo / social media');
-  return `<section id="zlecenia" class="rv" style="margin: 0 64px 96px; padding: 48px; border: 1px solid var(--line); border-radius: 28px; background: var(--surface); display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: center">
+  return `<section id="zlecenia" class="rv zl">
     <div style="display: flex; flex-direction: column; gap: 14px">
-      <span style="${MONO}; color: var(--accent-text)">~/wspolpraca</span>
-      <h2 style="margin: 0; font-weight: 600; font-size: 48px; line-height: 1.05; letter-spacing: -0.035em">Potrzebujesz grafik, wideo albo prowadzenia sociali?</h2>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink-muted)">Robię grafiki i karuzele, montuję krótkie wideo i prowadzę profile na Facebooku i Instagramie. Dla lokalnych firm, organizacji i inicjatyw. Napisz, czego potrzebujesz, a odpiszę z propozycją.</p>
+      <span class="zl-k">~/wspolpraca</span>
+      <h2 class="zl-h">Potrzebujesz grafik, wideo albo prowadzenia sociali?</h2>
+      <p class="zl-p">Robię grafiki i karuzele, montuję krótkie wideo i prowadzę profile na Facebooku i Instagramie. Dla lokalnych firm, organizacji i inicjatyw. Napisz, czego potrzebujesz, a odpiszę z propozycją.</p>
     </div>
     <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-      <a href="mailto:kontakt@mikolajborawski.pl?subject=${subj}" class="btn" data-goatcounter-click="cta-zlecenie" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; background: var(--accent); color: #0b0b0c; text-decoration: none; font-weight: 600">Napisz w sprawie zlecenia</a>
-      <a href="/o-mnie/" style="color: var(--ink-muted)">Zobacz, czym się zajmuję →</a>
+      <a href="mailto:kontakt@mikolajborawski.pl?subject=${subj}" class="btn zl-b" data-goatcounter-click="cta-zlecenie">Napisz w sprawie zlecenia</a>
+      <a href="/o-mnie/" class="zl-l">Zobacz, czym się zajmuję →</a>
     </div>
   </section>`;
 }
