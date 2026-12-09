@@ -66,9 +66,9 @@ const ul = (items: string[]) => `<ul>${items.map(i => `<li>${i}</li>`).join('')}
 export const POZA: ModalDef[] = [
   {
     id: 'm-cyber', kicker: 'security', title: 'Cyberbezpieczeństwo',
-    lead: 'Najbardziej wciąga mnie moment, w którym w zwykłym ruchu sieciowym albo zwykłym SMS-ie widać, że coś jest nie tak. I tłumaczenie tego tak, żeby zrozumiała to babcia.',
+    lead: 'Najbardziej wciąga mnie praca jak u detektywa: z jednego podejrzanego SMS-a dojść do domeny, serwera i całej kampanii. A potem wytłumaczyć to tak, żeby zrozumiała babcia.',
     blocks: [
-      { h: 'Jak się uczę', body: ul(['analizuję ruch sieciowy w Wiresharku i szukam w nim anomalii', 'ćwiczę na labach: wykrywanie ataków, analiza logów, podstawy hardeningu', 'czytam ostrzeżenia CERT Polska i śledzę nowe kampanie oszustów w Polsce']) },
+      { h: 'Jak się uczę', body: ul(['biały wywiad (OSINT): rejestracje domen, certyfikaty, hosting i ślady w otwartych źródłach', 'Cyber Threat Intelligence: śledzenie kampanii, wskaźniki kompromitacji (IOC) i techniki atakujących według MITRE ATT&CK', 'raporty CERT Polska i zespołów CTI oraz laby z wykrywania ataków i analizy logów']) },
       { h: 'Dokąd zmierzam', body: '<p>Chcę pracować w zespole Blue Team albo Cyber Threat Intelligence: wykrywać zagrożenia, zanim zrobią komuś krzywdę, i pisać o nich raporty, które da się zrozumieć. Dlatego uczę się też angielskiego na poziomie C2.</p>' },
       { h: 'Na tej stronie', body: `<p>${posts.length} ${pl(posts.length, 'poradnik', 'poradniki', 'poradników')} dla mieszkańców, quiz „Czy to oszustwo?” i ${notes.length} ${pl(notes.length, 'notatka', 'notatki', 'notatek')} o bezpieczeństwie po angielsku w wersji EN.</p>` }
     ],
