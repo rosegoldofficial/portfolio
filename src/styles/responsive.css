@@ -68,3 +68,8 @@ html, body { overflow-x: clip; }
   #obserwuj { margin: 0 20px 64px !important; padding: 28px 22px !important; }
   #obserwuj h2 { font-size: 28px !important; }
 }
+
+/* 6 pozycji w menu: ciaśniej na laptopach, żeby nagłówek mieścił się w jednym rzędzie */
+@media (min-width: 901px) and (max-width: 1200px) {
+  [data-mount] .hdr-nav .nav-link { padding: 0 10px !important; font-size: 13px !important; }
+}

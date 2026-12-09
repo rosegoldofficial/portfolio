@@ -5,7 +5,7 @@ import { poradyBody, modals } from './blocks';
 import { posts, searchIndex } from './posts';
 
 const LIVE = new Set(posts.map((p: any) => p.slug));
-const NAV: [string, string][] = [['/', 'Start'], ['/porady/', 'Porady'], ['/miasto/', 'Miasto'], ['/o-mnie/', 'O mnie'], ['/kontakt/', 'Kontakt']];
+const NAV: [string, string][] = [['/', 'Start'], ['/aktualnosci/', 'Aktualności'], ['/porady/', 'Porady'], ['/miasto/', 'Miasto'], ['/o-mnie/', 'O mnie'], ['/kontakt/', 'Kontakt']];
 const MAP: Record<string, string> = { top: '/', 'o-mnie': '/', porady: '/porady/', quiz: '/porady/#quiz', rodzice: '/porady/#rodzice', rada: '/miasto/', 'poza-polityka': '/o-mnie/', pisali: '/o-mnie/#pisali', zapytaj: '/kontakt/', obserwuj: '/#obserwuj' };
 
 const pill = (h: string, t: string, a: boolean) => `<a href="${h}" class="pill nav-link"${a ? ' aria-current="page"' : ''} style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 999px; text-decoration: none; font-size: 14px; color: ${a ? 'var(--ink); background: var(--surface-raised)' : 'var(--ink-muted)'}">${t}</a>`;

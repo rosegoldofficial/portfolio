@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/home.css';
+import { page } from '../../lib/page';
+import lista from '../../lib/aktualnosci.json';
+const pliki = import.meta.glob('../../sections/aktualnosci/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+export function getStaticPaths() {
+  return lista.map((a) => ({ params: { slug: a.slug }, props: { a } }));
+}
+const { a } = Astro.props;
+const html = page('/aktualnosci/', [pliki[`../../sections/aktualnosci/${a.slug}.html`]]);
+const url = `https://mikolajborawski.pl/aktualnosci/${a.slug}/`;
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, description: a.lead, datePublished: a.date, dateModified: a.date, inLanguage: 'pl', mainEntityOfPage: url, image: `https://mikolajborawski.pl/og/aktualnosci/${a.slug}.jpg`, author: { '@type': 'Person', name: 'Mikołaj Borawski', url: 'https://mikolajborawski.pl/' }, publisher: { '@type': 'Person', name: 'Mikołaj Borawski' } });
+---
+<BaseLayout title={`${a.title} · Mikołaj Borawski`} description={a.lead} lang="pl" mountName="home" preloadImage={false} type="article" image={`/og/aktualnosci/${a.slug}.jpg`} published={a.date} jsonLd={jsonLd}>
+  <Fragment set:html={html} />
+</BaseLayout>

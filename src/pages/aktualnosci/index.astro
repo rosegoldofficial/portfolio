@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/home.css';
+import { page, section } from '../../lib/page';
+import lista from '../../sections/strony/aktualnosci.html?raw';
+const html = page('/aktualnosci/', [lista, section('obserwuj')]);
+---
+<BaseLayout title="Aktualności · Mikołaj Borawski" description="Pełne wersje wpisów Mikołaja Borawskiego z Facebooka i Instagrama, ze źródłami: Częstochowa, referendum, samorząd." lang="pl" mountName="home" preloadImage={false} image="/og/aktualnosci/index.jpg">
+  <Fragment set:html={html} />
+</BaseLayout>
