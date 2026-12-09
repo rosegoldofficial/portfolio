@@ -1,0 +1,14 @@
+{
+  "_jak": "Wrzuć plik do public/img/zdjecia/ pod nazwą z pola plik (.webp albo .jpg). Zdjęcie pojawi się na stronie przy następnym buildzie. Bez pliku miejsce jest niewidoczne.",
+  "kim": { "plik": "kim-jestem", "alt": "Mikołaj Borawski w Częstochowie" },
+  "galeria": [
+    { "plik": "galeria-1", "podpis": "Bieżnia: start w barwach CKS Budowlani" },
+    { "plik": "galeria-2", "podpis": "Mistrzostwa Polski U16, Słupsk" },
+    { "plik": "galeria-3", "podpis": "Bieżnia: trening albo zawody" },
+    { "plik": "galeria-4", "podpis": "Zbiórka podpisów pod referendum" },
+    { "plik": "galeria-5", "podpis": "Referendum: rozmowy z mieszkańcami" },
+    { "plik": "galeria-6", "podpis": "Kiedrzyn" },
+    { "plik": "galeria-7", "podpis": "Przy pracy: grafika, wideo, social media" },
+    { "plik": "galeria-8", "podpis": "DungeonHub" }
+  ]
+}

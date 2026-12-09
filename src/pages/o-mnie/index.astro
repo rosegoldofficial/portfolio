@@ -2,9 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import '../../styles/home.css';
 import { page, section } from '../../lib/page';
+import { kim, galeria, zlecenia } from '../../lib/strony';
 
-const html = page('/o-mnie/', [section('poza-polityka'), section('pisali')]);
+const html = page('/o-mnie/', [kim(), section('poza-polityka'), galeria(), section('pisali'), zlecenia()]);
 ---
-<BaseLayout title="O mnie · Mikołaj Borawski" description="DungeonHub, cyberbezpieczeństwo, bieganie i marketing. Kim jest Mikołaj Borawski." lang="pl" mountName="home" preloadImage={false}>
+<BaseLayout title="O mnie · Mikołaj Borawski" description="Kim jest Mikołaj Borawski: marketing, grafika i social media, 11 lat biegania, referendum w Częstochowie i DungeonHub." lang="pl" mountName="home" preloadImage={false}>
   <Fragment set:html={html} />
 </BaseLayout>

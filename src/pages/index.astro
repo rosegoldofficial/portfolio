@@ -3,11 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/home.css';
 import { page, section } from '../lib/page';
 import skroty from '../sections/strony/skroty.html?raw';
+import { najnowsze } from '../lib/strony';
 import { graph, person, website, dungeonhub } from '../lib/seo';
 const site = Astro.site ?? new URL('https://mikolajborawski.pl');
 const ld = graph(website(site), person(site), dungeonhub(site));
-const html = page('/', [section('tresc'), section('o-mnie'), skroty, section('obserwuj')]);
+const html = page('/', [section('tresc'), section('o-mnie'), najnowsze(), skroty, section('obserwuj')]);
 ---
-<BaseLayout title="Mikołaj Borawski · Częstochowa" description="Mikołaj Borawski, 21 lat, Częstochowa. Głos młodych: bezpieczeństwo w sieci, jawne finanse, sprawy Częstochowy. Napisz albo zadzwoń." lang="pl" mountName="home" preloadImage={true} alternates={{ pl: "/", en: "/en/" }} type="profile" jsonLd={ld}>
+<BaseLayout title="Mikołaj Borawski · Częstochowa" description="Mikołaj Borawski, 21 lat, Częstochowa. My, głos młodych: bezpieczeństwo w sieci, jawne finanse, sprawy Częstochowy. Napisz albo zadzwoń." lang="pl" mountName="home" preloadImage={true} alternates={{ pl: "/", en: "/en/" }} type="profile" jsonLd={ld}>
   <Fragment set:html={html} />
 </BaseLayout>

@@ -25,9 +25,9 @@ def cover(out, guides=False):
     d.text((x + 26, 132), 'Częstochowa · Kiedrzyn · mikolajborawski.pl', font=G.font(24, 'Regular', True), fill=G.MUTED)
     f = G.font(70, 'Bold')
     d.text((x, 186), 'Mikołaj Borawski.', font=f, fill=G.INK)
-    d.text((x, 264), 'Patrzę miastu', font=f, fill=(138, 142, 150))
-    d.text((x, 342), 'na ręce.', font=f, fill=(138, 142, 150))
-    pf = G.font(26, 'SemiBold'); lab = 'Bezpiecznie w sieci  ·  porady dla mieszkańców'
+    d.text((x, 264), 'My, głos', font=f, fill=G.ACC)
+    d.text((x, 342), 'młodych.', font=f, fill=G.ACC)
+    pf = G.font(26, 'SemiBold'); lab = 'Bezpiecznie w sieci  ·  sprawy Częstochowy'
     tw = d.textlength(lab, font=pf)
     d.rounded_rectangle((x, 462, x + tw + 56, 516), radius=27, outline=(52, 55, 61), width=2)
     d.text((x + 28, 474), lab, font=pf, fill=G.INK)
