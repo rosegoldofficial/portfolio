@@ -51,7 +51,7 @@ export function kim() {
       <span style="${MONO}; color: var(--accent-text)">~/o-mnie</span>
       <h1 style="margin: 0; font-weight: 600; font-size: 88px; line-height: 0.95; letter-spacing: -0.045em">Kim jestem</h1>
       <p style="margin: 0; font-size: 20px; line-height: 1.6; color: var(--ink-muted); max-width: 620px">Mam 21 lat, od urodzenia mieszkam w Częstochowie, na Kiedrzynie. Na co dzień zajmuję się marketingiem i obsługą klienta w kancelarii doradztwa prawnego dla branży e-commerce. Po godzinach projektuję grafiki, montuję wideo i prowadzę social media.</p>
-      <p style="margin: 0; font-size: 20px; line-height: 1.6; color: var(--ink-muted); max-width: 620px">Przez 11 lat biegałem w CKS Budowlani Częstochowa i startowałem w Mistrzostwach Polski. W 2026 roku współkoordynowałem zbiórkę 22 441 podpisów pod referendum. Teraz zakładam stowarzyszenie „Głos młodych”.</p>
+      <p style="margin: 0; font-size: 20px; line-height: 1.6; color: var(--ink-muted); max-width: 620px">Przez 11 lat biegałem w CKS Budowlani Częstochowa i startowałem w Mistrzostwach Polski. W 2026 roku współkoordynowałem zbiórkę 22 441 podpisów pod referendum.</p>
       <div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 6px">
         <a href="/kontakt/" class="btn" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600">Napisz do mnie</a>
         <a href="#galeria" class="btn" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid var(--line-strong); text-decoration: none; color: var(--ink)">Oś czasu i zdjęcia ↓</a>
@@ -68,7 +68,6 @@ const LATA: [string, string][] = [
   ['2023', 'Rekord życiowy na 400 m: 51,29 s'],
   ['2026', 'Praca w marketingu, kancelaria doradztwa prawnego dla e-commerce'],
   ['2026', 'Współkoordynacja zbiórki 22 441 podpisów pod referendum'],
-  ['2027', 'Stowarzyszenie „Głos młodych” (w przygotowaniu)'],
 ];
 
 export function galeria() {
