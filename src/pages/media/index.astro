@@ -9,17 +9,17 @@ import { graph, person, breadcrumbs, faqPage } from '../../lib/seo';
 import { posts } from '../../lib/posts';
 const site = Astro.site ?? new URL('https://mikolajborawski.pl');
 const about = [
-  { q: 'Kim jest Mikołaj Borawski?', a: `Mikołaj Borawski ma 21 lat i mieszka w Częstochowie, w dzielnicy Kiedrzyn. Zajmuje się cyberbezpieczeństwem i jawnością finansów samorządu. W 2026 roku współkoordynował zbiórkę podpisów pod referendum w sprawie odwołania władz Częstochowy, a wcześniej założył platformę gier online DungeonHub.` },
+  { q: 'Kim jest Mikołaj Borawski?', a: `Mikołaj Borawski ma 21 lat i mieszka w Częstochowie, w dzielnicy Kiedrzyn. Zawodowo zajmuje się marketingiem i social mediami, a w cyberbezpieczeństwie interesuje go biały wywiad (OSINT) i Cyber Threat Intelligence. W 2026 roku współkoordynował zbiórkę podpisów pod referendum w sprawie odwołania władz Częstochowy, a wcześniej założył platformę gier online DungeonHub.` },
   { q: 'Jaką rolę miał w referendum w Częstochowie?', a: 'Współkoordynował zbiórkę podpisów pod wnioskiem o referendum w sprawie odwołania prezydenta i rady miasta. Pod wnioskiem złożono 22 441 podpisów, a referendum odbyło się 25 października 2026 roku.' },
-  { q: 'Czym zajmuje się zawodowo?', a: 'Pracuje jako specjalista ds. marketingu i obsługi klienta w kancelarii doradztwa prawnego dla branży e-commerce. Rozwija się w cyberbezpieczeństwie i chce pracować w zespole Blue Team albo Cyber Threat Intelligence.' },
+  { q: 'Czym zajmuje się zawodowo?', a: 'Pracuje jako specjalista ds. marketingu i obsługi klienta w kancelarii doradztwa prawnego dla branży e-commerce. Projektuje grafiki, montuje wideo i prowadzi media społecznościowe. Równolegle rozwija się w OSINT i Cyber Threat Intelligence i chce pracować w zespole CTI albo Blue Team.' },
   { q: 'Czym jest DungeonHub?', a: 'To platforma gier online, którą Mikołaj Borawski założył i prowadzi: lobby, tryby gry, serwery podzielone na sektory, portal ze sklepem i rankingami oraz wiki dla graczy. Przez lata współtworzyło ją około 50 osób.' },
   { q: 'Czym jest poradnik „Bezpiecznie w sieci”?', a: `To ${posts.length} krótkich poradników dla mieszkańców o tym, jak rozpoznać oszustwa przez SMS, telefon i internet, napisanych prostym językiem na stronie mikolajborawski.pl.` },
   { q: 'Jak się skontaktować?', a: 'Mailowo: kontakt@mikolajborawski.pl, telefonicznie: +48 510 684 160 albo przez formularz „Zapytaj mnie” na stronie głównej.' }
 ];
 const ld = graph(person(site), faqPage(about), breadcrumbs(site, [['Mikołaj Borawski', '/'], ['O mnie i dla mediów', '/media/']]));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const bioShort = 'Mikołaj Borawski (21 l.) z Częstochowy, z dzielnicy Kiedrzyn. Współkoordynował zbiórkę podpisów pod referendum w sprawie odwołania władz miasta w 2026 roku. Zajmuje się cyberbezpieczeństwem i jawnością finansów samorządu.';
-const bioLong = 'Mikołaj Borawski ma 21 lat, urodził się i mieszka w Częstochowie, w dzielnicy Kiedrzyn. W 2026 roku współkoordynował zbiórkę podpisów pod wnioskiem o referendum w sprawie odwołania prezydenta i rady miasta; pod wnioskiem złożono 22 441 podpisów. Interesuje się cyberbezpieczeństwem, szczególnie wykrywaniem zagrożeń i analizą oszustw internetowych, i prowadzi poradnik „Bezpiecznie w sieci” dla mieszkańców. Założył i prowadzi DungeonHub, platformę gier online, przy której przez lata pracowało około 50 osób. Przez 11 lat trenował lekkoatletykę w CKS Budowlani Częstochowa, startował w Mistrzostwach Polski U16. Zawodowo zajmuje się marketingiem i obsługą klienta.';
+const bioShort = 'Mikołaj Borawski (21 l.) z Częstochowy, z dzielnicy Kiedrzyn. Specjalista ds. marketingu, współkoordynator zbiórki podpisów pod referendum w sprawie odwołania władz miasta w 2026 roku. Pisze poradnik „Bezpiecznie w sieci”.';
+const bioLong = 'Mikołaj Borawski ma 21 lat, urodził się i mieszka w Częstochowie, w dzielnicy Kiedrzyn. W 2026 roku współkoordynował zbiórkę podpisów pod wnioskiem o referendum w sprawie odwołania prezydenta i rady miasta; pod wnioskiem złożono 22 441 podpisów. Interesuje się białym wywiadem (OSINT) i Cyber Threat Intelligence, czyli śledzeniem kampanii oszustów i infrastruktury, której używają, i prowadzi poradnik „Bezpiecznie w sieci” dla mieszkańców. Założył i prowadzi DungeonHub, platformę gier online, przy której przez lata pracowało około 50 osób. Przez 11 lat trenował lekkoatletykę w CKS Budowlani Częstochowa, startował w Mistrzostwach Polski U16. Zawodowo zajmuje się marketingiem, social mediami i obsługą klienta w kancelarii doradztwa prawnego dla branży e-commerce.';
 const photos = [
   { f: 'mikolaj-borawski-portret-biznesowy.jpg', l: 'Portret biznesowy', s: 'JPG · 1067×1474' },
   { f: 'mikolaj-borawski-portret-ciemne.jpg', l: 'Portret, ciemne tło', s: 'JPG · 1113×1392' },
@@ -75,7 +75,9 @@ const photos = [
           <dt>wiek</dt><dd>21 lat</dd>
           <dt>miejsce</dt><dd>Częstochowa, Kiedrzyn</dd>
           <dt>referendum 2026</dt><dd>współkoordynacja zbiórki podpisów; pod wnioskiem złożono 22 441 podpisów</dd>
-          <dt>zainteresowania</dt><dd>cyberbezpieczeństwo, jawność finansów miasta, sprawy młodych</dd>
+          <dt>praca</dt><dd>specjalista ds. marketingu i obsługi klienta, kancelaria doradztwa prawnego dla e-commerce</dd>
+          <dt>umiejętności</dt><dd>grafika, montaż wideo, social media, komunikacja kampanii</dd>
+          <dt>zainteresowania</dt><dd>OSINT, Cyber Threat Intelligence, oszustwa internetowe, sprawy młodych</dd>
           <dt>sport</dt><dd>11 lat lekkoatletyki, CKS Budowlani Częstochowa, Mistrzostwa Polski U16 (2020)</dd>
           <dt>projekt</dt><dd>DungeonHub, platforma gier online; założyciel</dd>
           <dt>strona</dt><dd>mikolajborawski.pl</dd>
@@ -86,7 +88,7 @@ const photos = [
         <h2>O czym mogę mówić</h2>
         <div class="grid2">
           <div class="mod"><span class="mod__n">01</span><h3>Oszustwa w sieci</h3><p>SMS-y „dopłać do paczki”, fałszywi konsultanci banku, podrobione głosy bliskich. Jak je rozpoznać i gdzie zgłaszać.</p></div>
-          <div class="mod"><span class="mod__n">02</span><h3>Jawność samorządu</h3><p>Nagrywanie komisji, protokoły w BIP i to, jak mieszkaniec może sprawdzić wydatki miasta.</p></div>
+          <div class="mod"><span class="mod__n">02</span><h3>Komunikacja oddolnej akcji</h3><p>Jak bez budżetu dotrzeć z przekazem do dziesiątek tysięcy mieszkańców: social media, grafiki, wolontariusze.</p></div>
           <div class="mod"><span class="mod__n">03</span><h3>Referendum od środka</h3><p>Jak wygląda zbiórka ponad 20 tysięcy podpisów: organizacja wolontariuszy, logistyka i terminy.</p></div>
           <div class="mod"><span class="mod__n">04</span><h3>Młodzi w mieście</h3><p>Młodzieżowa Rada Miasta, pierwsza praca, powody, dla których młodzi wyjeżdżają z Częstochowy.</p></div>
         </div>

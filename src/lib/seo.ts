@@ -24,7 +24,7 @@ export const person = (site: URL) => ({
   jobTitle: 'Specjalista ds. marketingu i obsługi klienta',
   description: 'Mikołaj Borawski z Częstochowy (Kiedrzyn). Współkoordynował zbiórkę podpisów pod referendum w sprawie odwołania władz Częstochowy w 2026 roku, prowadzi poradnik „Bezpiecznie w sieci” dla mieszkańców i założył platformę gier online DungeonHub.',
   homeLocation: { '@type': 'Place', name: 'Częstochowa, Kiedrzyn', address: { '@type': 'PostalAddress', addressLocality: 'Częstochowa', addressCountry: 'PL' } },
-  knowsAbout: ['cyberbezpieczeństwo', 'Blue Team', 'Cyber Threat Intelligence', 'oszustwa internetowe', 'jawność finansów samorządu', 'Częstochowa', 'gry online', 'marketing'],
+  knowsAbout: ['cyberbezpieczeństwo', 'Blue Team', 'Cyber Threat Intelligence', 'oszustwa internetowe', 'OSINT', 'social media', 'grafika', 'Częstochowa', 'gry online', 'marketing'],
   knowsLanguage: ['pl', 'en'],
   founder: { '@id': abs(site, '/projekty/dungeonhub/#org') },
   sameAs: SAME_AS
