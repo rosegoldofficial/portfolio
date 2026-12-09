@@ -1,4 +1,5 @@
 ---
+import SiteFooter from '../../components/SiteFooter.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SubHeader from '../../components/SubHeader.astro';
 import { icon } from '../../lib/icons';
@@ -105,6 +106,7 @@ const photos = [
     </main>
     <div class="toast" role="status" hidden data-toast>Skopiowano</div>
   </div>
+  <SiteFooter />
 </BaseLayout>
 <script>
   document.addEventListener('astro:page-load', () => {

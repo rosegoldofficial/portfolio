@@ -4,12 +4,14 @@ interface Props { back?: { href: string; label: string }; lang?: 'pl' | 'en' }
 const { back, lang = 'pl' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const home = lang === 'en' ? `${base}/en/` : `${base}/`;
+const NAV: [string, string][] = [['/', 'Start'], ['/aktualnosci/', 'Aktualności'], ['/porady/', 'Porady'], ['/miasto/', 'Miasto'], ['/o-mnie/', 'O mnie']];
 ---
 <header class="hdr sub-hdr">
   <a href={home} class="sub-logo">borawski<span>_</span></a>
+  {lang === 'pl' && <nav class="sub-nav" aria-label="Główna">{NAV.map(([h, t]) => <a href={`${base}${h}`}>{t}</a>)}</nav>}
   <div class="sub-right">
     {back && <a href={`${base}${back.href}`} class="sub-back">← {back.label}</a>}
-    <a href={lang === 'en' ? 'mailto:kontakt@mikolajborawski.pl' : `${base}/#zapytaj`} class="btn sub-cta">{lang === 'en' ? 'Contact' : 'Kontakt'}</a>
+    <a href={lang === 'en' ? 'mailto:kontakt@mikolajborawski.pl' : `${base}/kontakt/`} class="btn sub-cta">{lang === 'en' ? 'Contact' : 'Kontakt'}</a>
   </div>
 </header>
 <style>
@@ -20,6 +22,10 @@ const home = lang === 'en' ? `${base}/en/` : `${base}/`;
   .sub-back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line-strong); text-decoration: none; font-size: 14px; color: var(--ink); transition: border-color .25s, transform .25s; }
   .sub-back:hover { border-color: var(--accent); transform: translateX(-2px); }
   .sub-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+  .sub-nav { display: flex; gap: 4px; padding: 5px; border: 1px solid var(--line); border-radius: 999px; }
+  .sub-nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; text-decoration: none; font-size: 14px; color: var(--ink-muted); transition: color .2s, background .2s; }
+  .sub-nav a:hover { color: var(--ink); background: var(--surface-raised, rgba(255,255,255,.06)); }
+  @media (max-width: 1100px) { .sub-nav { display: none; } }
   @media (max-width: 900px) { .sub-hdr { padding: 14px 20px; } }
   @media (max-width: 480px) { .sub-cta { display: none; } }
 </style>

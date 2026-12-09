@@ -1,4 +1,5 @@
 ---
+import SiteFooter from '../../components/SiteFooter.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SubHeader from '../../components/SubHeader.astro';
 import { posts, dateLabel } from '../../lib/posts';
@@ -31,7 +32,7 @@ const ld = graph(
 <BaseLayout title={`${post.title} · Mikołaj Borawski`} description={(post.card + ' ' + post.lead).slice(0, 158)} image={ogPath} type="article" published={post.date} jsonLd={ld}>
   <div class="page">
     <div class="prog" aria-hidden="true"></div>
-    <SubHeader back={{ href: '/#porady', label: 'Wszystkie porady' }} />
+    <SubHeader back={{ href: '/porady/', label: 'Wszystkie porady' }} />
     <article id="wpis" class="art">
       <div class="art__meta in1">
         <span class="k">{post.num} · {post.tag}</span>
@@ -117,6 +118,7 @@ const ld = graph(
     </article>
     <div class="toast" role="status" hidden data-toast>Link skopiowany, wklej go rodzinie</div>
   </div>
+  <SiteFooter />
 </BaseLayout>
 <script>
   import { initPostTools } from '../../scripts/post.js';

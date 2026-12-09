@@ -89,8 +89,8 @@ export function galeria() {
     : '';
   return `<section id="galeria" class="rv" style="padding: 0 64px 96px; display: flex; flex-direction: column; gap: 28px">
     <div style="display: flex; flex-direction: column; gap: 10px"><span style="${MONO}; color: var(--accent-text)">~/os-czasu</span><h2 style="margin: 0; font-weight: 600; font-size: 56px; line-height: 1.02; letter-spacing: -0.04em">Po drodze</h2></div>
-    <ol class="tl">${LATA.map(([r, t], i) => `
-      <li class="tl-i${i === LATA.length - 1 ? ' tl-now' : ''}"><span class="tl-y">${r}</span><span class="tl-d" aria-hidden="true"></span><span class="tl-t">${esc(t)}</span></li>`).join('')}
+    <ol class="os">${LATA.map(([r, t], i) => `
+      <li class="os-i${i === LATA.length - 1 ? ' os-now' : ''}"><span class="os-y">${r}</span><span class="os-d" aria-hidden="true"></span><span class="os-t">${esc(t)}</span></li>`).join('')}
     </ol>${fotki}
   </section>`;
 }

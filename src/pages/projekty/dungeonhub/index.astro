@@ -1,4 +1,5 @@
 ---
+import SiteFooter from '../../../components/SiteFooter.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SubHeader from '../../../components/SubHeader.astro';
 import { icon } from '../../../lib/icons';
@@ -6,7 +7,7 @@ import '../../../styles/prose.css';
 import '../../../styles/pages.css';
 import { graph, dungeonhub, person, breadcrumbs } from '../../../lib/seo';
 const site = Astro.site ?? new URL('https://mikolajborawski.pl');
-const ld = graph(dungeonhub(site), person(site), breadcrumbs(site, [['Mikołaj Borawski', '/'], ['Poza polityką', '/#poza-polityka'], ['DungeonHub', '/projekty/dungeonhub/']]));
+const ld = graph(dungeonhub(site), person(site), breadcrumbs(site, [['Mikołaj Borawski', '/'], ['O mnie', '/o-mnie/'], ['DungeonHub', '/projekty/dungeonhub/']]));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const modules = [
   { n: '01', h: 'Sieć serwerów', p: 'To nie jeden serwer, tylko kilka połączonych ze sobą. Gracz wchodzi przez lobby i stamtąd przechodzi do wybranego trybu.', li: ['lobby, które rozdziela graczy między tryby', 'dwa tryby gry, w tym lochy z poziomami trudności, bossami i nagrodami', 'podział na sektory: obciążenie rozkłada się na kilka serwerów, więc sieć nie zwalnia przy większym ruchu', 'klany, PvP i postęp postaci wspólny dla całej sieci'], tags: ['Java', 'lobby', 'sektory'] },
@@ -18,7 +19,7 @@ const modules = [
 <BaseLayout title="DungeonHub · case study · Mikołaj Borawski" description="DungeonHub: platforma gier online, którą założyłem i prowadzę. Lobby, dwa tryby, sektory, portal ze sklepem i rankingami, wiki i moderacja społeczności." jsonLd={ld}>
   <div class="page">
     <div class="prog" aria-hidden="true"></div>
-    <SubHeader back={{ href: '/#poza-polityka', label: 'Poza polityką' }} />
+    <SubHeader back={{ href: '/o-mnie/', label: 'O mnie' }} />
     <main class="art art--wide">
       <div class="hero2">
         <span class="kick in1">projekt główny / dungeonhub.pl</span>
@@ -83,4 +84,5 @@ const modules = [
       </div>
     </main>
   </div>
+  <SiteFooter />
 </BaseLayout>

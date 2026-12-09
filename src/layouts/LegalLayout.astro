@@ -1,16 +1,20 @@
 ---
+import SiteFooter from '../components/SiteFooter.astro';
 import BaseLayout from './BaseLayout.astro';
+import SubHeader from '../components/SubHeader.astro';
 interface Props { title: string; description: string; updated: string; }
 const { title, description, updated } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title={`${title} · Mikołaj Borawski`} description={description}>
+  <SubHeader />
   <main class="legal">
     <a class="back" href={`${base}/`}>← mikolajborawski.pl</a>
     <h1>{title}</h1>
     <p class="upd">Aktualizacja: {updated}</p>
     <slot />
   </main>
+  <SiteFooter />
 </BaseLayout>
 <style>
   .legal { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; font-size: 17px; line-height: 1.65; color: var(--ink-soft); }

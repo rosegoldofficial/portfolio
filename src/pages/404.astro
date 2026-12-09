@@ -1,4 +1,5 @@
 ---
+import SiteFooter from '../components/SiteFooter.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SubHeader from '../components/SubHeader.astro';
 import { posts } from '../lib/posts';
@@ -73,6 +74,7 @@ const latest = posts.slice(-3).reverse();
       g.hidden = false;
     })();
   </script>
+  <SiteFooter />
 </BaseLayout>
 
 <style>

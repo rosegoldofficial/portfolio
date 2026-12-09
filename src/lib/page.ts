@@ -19,6 +19,9 @@ const header = (active: string) => {
 };
 const footer = () => markup.slice(markup.indexOf('<footer id="kontakt"')).replace('<!--MODALS-->', modals(false));
 
+/** Stopka strony głównej do podstron z własnym nagłówkiem (porady, case study, media, prawne). */
+export const siteFooter = () => withBase(links(footer()));
+
 export function section(id: string) {
   const m = markup.match(new RegExp(`<section id="${id}"[\\s\\S]*?</section>`));
   if (!m) throw new Error('brak sekcji ' + id);
