@@ -27,6 +27,6 @@ export default defineConfig({
   site: process.env.SITE_URL || 'https://mikolajborawski.pl',
   base: process.env.SITE_BASE || '/',
   trailingSlash: 'ignore',
-  integrations: [polishOrphans, sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/losowa') })],
+  integrations: [polishOrphans, sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/losowa') && !page.includes('/qr/') })],
   build: { format: 'directory', inlineStylesheets: 'always' }
 });

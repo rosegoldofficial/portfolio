@@ -72,7 +72,7 @@ export const POZA: ModalDef[] = [
       { h: 'Dokąd zmierzam', body: '<p>Chcę pracować w zespole Blue Team albo Cyber Threat Intelligence: wykrywać zagrożenia, zanim zrobią komuś krzywdę, i pisać o nich raporty, które da się zrozumieć. Dlatego uczę się też angielskiego na poziomie C2.</p>' },
       { h: 'Na tej stronie', body: `<p>${posts.length} ${pl(posts.length, 'poradnik', 'poradniki', 'poradników')} dla mieszkańców, quiz „Czy to oszustwo?” i ${notes.length} ${pl(notes.length, 'notatka', 'notatki', 'notatek')} o bezpieczeństwie po angielsku w wersji EN.</p>` }
     ],
-    cta: { label: 'Przeczytaj porady', href: '#porady' }
+    cta: { label: 'Przeczytaj porady', href: '/porady/' }
   },
   {
     id: 'm-sport', kicker: 'sport', title: '11 lat biegania',

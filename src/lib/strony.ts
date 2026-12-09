@@ -4,6 +4,7 @@ import path from 'node:path';
 import akt from './aktualnosci.json';
 import zdj from './zdjecia.json';
 import { posts } from './posts';
+import { icon } from './icons';
 
 const MONO = "font-family: 'JetBrains Mono', monospace; font-size: 13px";
 const DIR = path.join(process.cwd(), 'public/img/zdjecia');
@@ -106,6 +107,24 @@ export function zlecenia() {
     <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
       <a href="mailto:kontakt@mikolajborawski.pl?subject=${subj}" class="btn zl-b" data-goatcounter-click="cta-zlecenie">Napisz w sprawie zlecenia</a>
       <a href="/o-mnie/" class="zl-l">Zobacz, czym się zajmuję →</a>
+    </div>
+  </section>`;
+}
+
+const RODZICE: [string, keyof typeof icon][] = [['pierwszy-telefon-dziecka', 'shield'], ['gry-online-dziecka', 'dices'], ['oszustwa-w-grach', 'lock'], ['zakupy-w-grach', 'download'], ['umowa-rodzinna', 'check'], ['zdjecia-dzieci', 'share']];
+
+export function rodzice() {
+  const lista = RODZICE.map(([slug, ic]) => ({ p: posts.find((x) => x.slug === slug), ic })).filter((x) => x.p);
+  return `<section id="rodzice" class="rv rdz" style="padding: 0 64px 96px">
+    <div class="rdz-in">
+      <div class="rdz-head">
+        <span style="${MONO}; color: var(--accent-text)">~/dla-rodzicow</span>
+        <h2 style="margin: 0; font-weight: 600; font-size: 48px; line-height: 1.02; letter-spacing: -0.04em">Dla rodziców</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: var(--ink-muted)">Pierwszy telefon, gry z czatem, zdjęcia w sieci. ${lista.length} porad, które warto przeczytać, zanim dziecko zrobi to samo.</p>
+      </div>
+      <div class="rdz-list">${lista.map(({ p, ic }) => `
+        <a href="/porady/${p!.slug}/" class="rdz-i"><span class="rdz-ic">${(icon as any)[ic](20)}</span><span class="rdz-tx"><b>${esc(p!.title)}</b><small>${esc(p!.card || '')}</small></span><span class="rdz-m">${p!.minutes} min</span></a>`).join('')}
+      </div>
     </div>
   </section>`;
 }

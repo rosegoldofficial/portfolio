@@ -35,6 +35,23 @@ const modules = [
       </div>
 
       <section class="sec">
+        <h2>Jak to działa</h2>
+        <div class="dh-arch" aria-label="Schemat: gracz wchodzi przez lobby, wybiera tryb gry, a ruch rozkłada się na sektory. Obok portal, wiki i Discord na wspólnych kontach.">
+          <div class="dh-col"><span class="dh-k">wejście</span><div class="dh-box dh-acc">Gracz</div></div>
+          <span class="dh-arr" aria-hidden="true">→</span>
+          <div class="dh-col"><span class="dh-k">rozdzielanie</span><div class="dh-box">Lobby</div></div>
+          <span class="dh-arr" aria-hidden="true">→</span>
+          <div class="dh-col"><span class="dh-k">tryby gry</span><div class="dh-box">Tryb 1</div><div class="dh-box">Tryb 2</div></div>
+          <span class="dh-arr" aria-hidden="true">→</span>
+          <div class="dh-col"><span class="dh-k">sektory</span><div class="dh-sec"><i>S1</i><i>S2</i><i>S3</i><i>…</i></div></div>
+        </div>
+        <div class="dh-side">
+          <span class="dh-k">wokół gry · wspólne konto gracza</span>
+          <div class="dh-chips"><span>Portal dungeonhub.pl</span><span>Sklep i płatności</span><span>Rankingi</span><span>Wiki</span><span>Discord + bot</span><span>Moderacja AI</span></div>
+        </div>
+      </section>
+
+      <section class="sec">
         <h2>Z czego się składa</h2>
         <div class="grid2">
           {modules.map(m => (
@@ -51,12 +68,12 @@ const modules = [
 
       <section class="sec">
         <h2>Moja rola</h2>
-        <div class="grid2">
-          <div class="mod"><span class="mod__n">ludzie</span><h3>Zespół</h3><p>Przez lata przez projekt przewinęło się około 50 osób: administracja, moderacja i developerzy. Rekrutuję, dzielę zadania, rozwiązuję konflikty i pilnuję, żeby każdy wiedział, za co odpowiada.</p></div>
-          <div class="mod"><span class="mod__n">operacje</span><h3>Decyzje i całość</h3><p>Jako założyciel odpowiadam za kierunek, budżet, płatności, regulaminy i to, żeby sieć działała całą dobę. Gdy coś pada, to ja koordynuję naprawę.</p></div>
-          <div class="mod"><span class="mod__n">technika</span><h3>Architektura</h3><p>Układ sieci, lobby, tryby i sektory, wdrożenia w kontenerach Docker i portal w Next.js 15. Bezpieczeństwo kont i infrastruktury to część mojej codziennej pracy.</p></div>
-          <div class="mod"><span class="mod__n">scena</span><h3>Poza DungeonHubem</h3><p>Często pomagam przy innych projektach na polskiej scenie gier online i znam wielu właścicieli, administratorów i developerów z całego kraju.</p></div>
-        </div>
+        <ol class="en-steps">
+          <li><span class="en-n">ludzie</span><h3>Zespół</h3><p>Przez lata przez projekt przewinęło się około 50 osób: administracja, moderacja i developerzy. Rekrutuję, dzielę zadania, rozwiązuję konflikty i pilnuję, żeby każdy wiedział, za co odpowiada.</p></li>
+          <li><span class="en-n">operacje</span><h3>Decyzje i całość</h3><p>Jako założyciel odpowiadam za kierunek, budżet, płatności, regulaminy i to, żeby sieć działała całą dobę. Gdy coś pada, to ja koordynuję naprawę.</p></li>
+          <li><span class="en-n">technika</span><h3>Architektura</h3><p>Układ sieci, lobby, tryby i sektory, wdrożenia w kontenerach Docker i portal w Next.js 15. Bezpieczeństwo kont i infrastruktury to część mojej codziennej pracy.</p></li>
+          <li><span class="en-n">scena</span><h3>Poza DungeonHubem</h3><p>Często pomagam przy innych projektach na polskiej scenie gier online i znam wielu właścicieli, administratorów i developerów z całego kraju.</p></li>
+        </ol>
       </section>
 
       <section class="sec">
@@ -80,7 +97,7 @@ const modules = [
 
       <div class="cta-row">
         <a class="btn sub-like tb tb--solid" href="https://dungeonhub.pl" target="_blank" rel="noopener">Wejdź na dungeonhub.pl <Fragment set:html={icon.arrowUpRight(16)} /></a>
-        <a class="tb" href={`${base}/#zapytaj`}>Zapytaj o projekt</a>
+        <a class="tb" href={`${base}/kontakt/`}>Zapytaj o projekt</a>
       </div>
     </main>
   </div>
