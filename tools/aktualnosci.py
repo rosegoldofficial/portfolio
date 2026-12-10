@@ -8,6 +8,39 @@ OG = os.path.join(ROOT, 'public/og/aktualnosci'); os.makedirs(OG, exist_ok=True)
 SEC = os.path.join(ROOT, 'src/sections/aktualnosci'); os.makedirs(SEC, exist_ok=True)
 
 ART = [{
+ 'slug': 'leszczyna-stadion-rakowa', 'date': '2026-12-10', 'tag': 'Miasto',
+ 'title': 'Mówi, że stadion powstanie. W Sejmie głosowała przeciw',
+ 'lead': 'Izabela Leszczyna zapowiada stadion Rakowa. Sześć dni wcześniej głosowała przeciw 10 mln zł z budżetu państwa na jego projekt.',
+ 'body': [
+  'Posłanka Leszczyna 10 grudnia: „Stadion Rakowa powstanie”. Posłanka Leszczyna 4 grudnia w Sejmie: przeciw 10 mln zł na ten stadion.',
+  ('h', 'Poprawka nr 50'),
+  'Do budżetu państwa na 2027 rok trafiła poprawka nr 50: 10 mln zł na prace przygotowawcze i projektowe nowego stadionu Rakowa. Sejm ją odrzucił, 181 za, 231 przeciw. Cały klub KO, 153 posłów, był przeciw. Wśród nich Izabela Leszczyna, posłanka z naszego okręgu. Protokół głosowania nr 64 jest na stronie Sejmu, każdy może sprawdzić.',
+  ('h', 'Kto zabezpieczył pieniądze na 2027?'),
+  'Sześć dni później ta sama posłanka ogłasza, że pieniądze na 2027 są „zabezpieczone w budżecie miasta” dzięki komisarzowi. Tyle że kwotę na projekt stadionu w 2027 roku zapisała rada miasta jeszcze w sierpniu, jednogłośnie. Nie komisarz.',
+  'Komisarza wyznaczył premier, żeby poprowadził miasto do wyborów 24 stycznia. Nie po to, żeby posłowie partii rządzącej przypisywali mu zasługi w kampanii.',
+  ('a', 'W Warszawie przeciw, w Częstochowie po oklaski. Zapamiętajcie to do stycznia.'),
+ ],
+ 'src': [('Sejm RP, 71. posiedzenie, głosowanie nr 64 (4.12.2026), protokół imienny', 'https://api.sejm.gov.pl/sejm/term10/votings/71/64/pdf'),
+         ('Druk nr 3387-A: poprawki do ustawy budżetowej na 2027 rok', 'https://api.sejm.gov.pl/sejm/term10/prints/3387-A/3387-A.pdf'),
+         ('Dziennik Zachodni: Raków Częstochowa przegrał w Sejmie', 'https://dziennikzachodni.pl/rakow-czestochowa-przegral-w-sejmie-stawka-byly-duze-pieniadze-na-budowe-stadionu/ar/c2p2-29584465'),
+         ('ESKA: rada miasta jednogłośnie za pieniędzmi na projekt stadionu', 'https://www.eska.pl/news/sport/nowy-stadion-rakowa-kiedy-pierwszy-mecz-aa-E26b-EaEZ-SuMi.html')],
+}, {
+ 'slug': 'czystka-w-radach-spolek-miejskich', 'date': '2026-12-10', 'tag': 'Referendum',
+ 'title': 'Kot wyleciał z rady MPK. I nie on jeden',
+ 'lead': 'Osiem osób straciło miejsca w radach nadzorczych pięciu spółek miejskich. Do tego sprawa odprawy w PWiK.',
+ 'body': [
+  'Jak ustaliła miejska.pl, w radach nadzorczych miejskich spółek odbyła się duża czystka. Z MPK odchodzi Łukasz Kot, z Oczyszczalni „Warta” Paweł Konieczny i Paweł Musiał, z Sobreko Daniel Woch i Piotr Urbaniak. Mariusz Sikora traci miejsce w radzie ZGM-TBS, a Marek Spyra i Piotr Zawada w radzie CPK.',
+  ('h', 'Osiem osób, pięć spółek'),
+  'Łukasz Kot trafił do rady MPK 19 marca 2026 roku, jeszcze jako wiceprezydent. Według KRS był zastępcą przewodniczącego rady.',
+  'Nikomu z wymienionych nie przypisuję zarzutów. Stracili miejsca w radach nadzorczych i tylko o tym jest ten wpis.',
+  ('h', 'Odprawa w PWiK'),
+  'Jest jeszcze sprawa Jarosława Marszałka. Rada nadzorcza PWiK odwołała go z zarządu, ale dopiero od 15 stycznia, czyli dzień po rocznicy jego zatrudnienia. Komisarz szacuje, że może mu to dać nawet ok. 200 tys. zł świadczeń.',
+  'Te zmiany nie spadły z nieba. 25 października mieszkańcy powiedzieli „dość” i dopiero wtedy ruszyły porządki.',
+  ('q', 'To nie jest łaska komisarza. To efekt 25 października. Bez referendum ci ludzie siedzieliby w radach do dziś.'),
+ ],
+ 'src': [('miejska.pl: informacja o zmianach w radach nadzorczych (9.12.2026) i tekst „Marszałek odwołany. Pabiś zapowiada głębokie zmiany”', 'https://miejska.pl/'),
+         ('Krajowy Rejestr Sądowy: skład rady nadzorczej MPK Częstochowa', 'https://ekrs.ms.gov.pl/')],
+}, {
  'slug': 'odwolany-wciaz-w-zarzadzie-zmp', 'date': '2026-12-09', 'tag': 'Referendum',
  'title': 'Odwołany. A wciąż w zarządzie',
  'lead': 'Krzysztof Matyjaszczyk został odwołany w referendum, a nadal jest wiceprezesem Związku Miast Polskich. Wyjaśniam, jak to możliwe.',
