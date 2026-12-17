@@ -8,6 +8,87 @@ OG = os.path.join(ROOT, 'public/og/aktualnosci'); os.makedirs(OG, exist_ok=True)
 SEC = os.path.join(ROOT, 'src/sections/aktualnosci'); os.makedirs(SEC, exist_ok=True)
 
 ART = [{
+ 'slug': 'komisarz-i-kandydat', 'date': '2026-12-17', 'tag': 'Wybory',
+ 'title': 'Zawodnik i sędzia w jednej osobie',
+ 'lead': 'Komisarz Pabiś dopisuje do budżetu 9,6 mln zł na teatr, a pięć dni później jako kandydat chwali się, że je „wygospodarował”.',
+ 'body': [
+  'Wyobraź sobie mecz, w którym jeden z zawodników jest też sędzią. Tak wygląda teraz Częstochowa.',
+  'Od 5 listopada Łukasz Pabiś jest komisarzem miasta. Wyznaczył go premier. Ma w rękach władzę prezydenta i całej rady miasta naraz. Sam ustalił podatki na 2027 rok. Sam wprowadził opłatę miejscową. Sam napisał budżet na 2,37 mld zł. Nikt nie może zgłosić poprawki ani zagłosować przeciw, bo rady nie ma.',
+  ('h', 'Pięć dni'),
+  '10 grudnia komisarz dopisuje do budżetu nowe wydatki: 9,6 mln zł na teatr, 2 mln zł na plac zabaw w parku Lisiniec, wodny plac zabaw, punkt urzędu w Galerii Jurajskiej. Wydatki miasta rosną łącznie o 6,1 mln zł.',
+  '15 grudnia ogłasza, że jest kandydatem KO na prezydenta. Na tej samej konferencji wylicza, co „jako komisarzowi udało się wygospodarować w budżecie”.',
+  'Pięć dni. Najpierw jako urzędnik wpisuje teatr do budżetu, a potem jako kandydat mówi, że udało mu się „wygospodarować” na niego pieniądze.',
+  'Pozostali kandydaci mogą obiecywać. On może obiecać i od razu wpisać to do budżetu miasta, którego nikt poza nim nie zatwierdza.',
+  ('h', 'Apel'),
+  'Nie twierdzę, że to nielegalne. Przepisy tego nie zabraniają. Pytam o uczciwość. Mieszkańcy zrobili referendum, żeby o mieście znowu decydowali ludzie wybrani w wyborach, a nie jedna osoba z nominacji.',
+  ('a', 'Panie komisarzu, do 24 stycznia żadnych nowych wydatków dopisywanych w trakcie własnej kampanii. Niech o nowych pomysłach zdecyduje rada, którą wybierzemy.'),
+  'PS. Zanim Łukasz Pabiś został wiceprezydentem, był dyrektorem biura poselskiego Izabeli Leszczyny. Tej samej, która 4 grudnia głosowała w Sejmie przeciw 10 mln zł na stadion Rakowa.',
+ ],
+ 'src': [('Polsat News, PAP, Gazeta Regionalna, RMF24, naszemiasto.pl: autopoprawka do projektu budżetu (10.12.2026) i konferencja kandydata (15.12.2026)', None),
+         ('Interia: Łukasz Pabiś komisarzem Częstochowy, nominacja 5 listopada', 'https://wydarzenia.interia.pl/slaskie/news-wybrano-komisarza-czestochowy-jest-decyzja-premiera,nId,23569241'),
+         ('xyz.pl: Pabiś w latach 2007–2019 asystentem, potem dyrektorem biura posłanki Leszczyny', 'https://xyz.pl/dzieje-sie/premier-donald-tusk-powolal-komisarza-czestochowy-to-wiceprezydent-miasta-2855'),
+         ('Mówi, że stadion powstanie. W Sejmie głosowała przeciw (wpis z 10 grudnia)', '/aktualnosci/leszczyna-stadion-rakowa/')],
+}, {
+ 'slug': 'budzet-2027-zero-radnych', 'date': '2026-12-15', 'tag': 'Miasto',
+ 'title': '2,4 miliarda złotych. Zero radnych',
+ 'lead': 'Budżet Częstochowy na 2027 rok uchwali jedna osoba. Ale nowa rada, wybrana 24 stycznia, będzie mogła go zmienić.',
+ 'body': [
+  'Tyle wyda Częstochowa w 2027 roku. Według projektu budżetu dochody to ponad 2 mld 318 mln zł, a wydatki blisko 2 mld 367 mln zł.',
+  'Zwykle nad takim budżetem pracuje 25 radnych. Są komisje, poprawki, spory, głosowanie. Każdy mieszkaniec wie, do kogo z tym pójść.',
+  'Tym razem nie ma nikogo. Rada została odwołana w referendum, więc budżet przygotowuje i uchwala jedna osoba: komisarz. Sam mówi to wprost: „Muszę podjąć tę decyzję jednoosobowo.”',
+  'I ma rację, takie jest prawo. Jeśli komisarz nie uchwali budżetu do 31 stycznia, zrobi to Regionalna Izba Obrachunkowa. Nie mam do niego pretensji o to, że podpisze.',
+  ('h', 'Ten budżet da się zmienić'),
+  'Zrobi to nowa rada miasta, wybrana 24 stycznia. Pod warunkiem, że będą w niej ludzie, którym zależy na każdej złotówce, a nie na kolejnej kadencji.',
+  ('q', 'Nie wygraliśmy referendum po to, żeby o pieniądzach miasta znowu decydowano bez mieszkańców. Styczeń to nasza druga szansa.'),
+  ('a', 'Na co Ty w pierwszej kolejności wydałbyś pieniądze miasta w 2027? Napisz w komentarzu pod postem.'),
+ ],
+ 'src': [('Projekt budżetu Częstochowy na 2027 r.; naszemiasto.pl', None),
+         ('Radio Jura: projekt budżetu miasta na 2027 już po pierwszym czytaniu', 'https://www.radiojura.pl/projekt-budzetu-miasta-na-2027-juz-po-pierwszym-czytaniu-co-z-zadluzeniem.html')],
+}, {
+ 'slug': '13-grudnia-1981', 'date': '2026-12-13', 'tag': 'Pamięć',
+ 'title': '13.12.1981. 45 lat temu',
+ 'lead': 'Ponad 9700 internowanych, 56 ofiar śmiertelnych według IPN, 586 dni stanu wojennego.',
+ 'body': [
+  'Ponad 9700 internowanych. 56 ofiar śmiertelnych według IPN. 586 dni stanu wojennego.',
+  'Mam 21 lat i w tym roku mogłem bez strachu zbierać podpisy i odwołać władzę miasta. Ktoś za tę wolność zapłacił.',
+  ('a', '13 grudnia zapal świecę w oknie.'),
+ ],
+ 'src': [('Instytut Pamięci Narodowej: liczba internowanych (10 132 decyzje wobec 9736 osób), szacunek ofiar z 2006 r., czas trwania stanu wojennego', None)],
+}, {
+ 'slug': 'pierwszy-raz-przy-urnie', 'date': '2026-12-12', 'tag': 'Wybory',
+ 'title': 'Pierwszy raz przy urnie? Ten wpis jest dla Ciebie',
+ 'lead': '24 stycznia, 7:00–21:00. Kto może głosować, co zabrać, ile kart dostaniesz i co, jeśli studiujesz w innym mieście. Bez agitacji.',
+ 'body': [
+  '24 stycznia Częstochowa wybiera nowego prezydenta i radę miasta. Dla wielu osób z mojego pokolenia to będą pierwsze wybory w życiu. I nikt nie tłumaczy, jak to wygląda. Więc tłumaczę ja. Bez agitacji, bez nazwisk, same konkrety.',
+  ('h', 'Czy możesz głosować?'),
+  'Tak, jeśli najpóźniej 24 stycznia kończysz 18 lat i jesteś w rejestrze wyborców w Częstochowie. Mieszkasz tu bez meldunku? Złóż w Urzędzie Miasta wniosek o wpisanie do rejestru wyborców. Kalendarz wyborczy nie podaje na to terminu, więc zrób to jak najszybciej.',
+  ('h', 'Gdzie i kiedy?'),
+  'Niedziela, 24 stycznia, od 7:00 do 21:00. Lista lokali ma być podana najpóźniej 25 grudnia. Swój lokal sprawdzisz na wybory.gov.pl albo na stronie Urzędu Miasta.',
+  ('h', 'Co zabrać i jak głosować?'),
+  'Dowód osobisty albo inny dokument ze zdjęciem, może być mObywatel. Dostaniesz dwie karty: na prezydenta i do rady. Na karcie na prezydenta stawiasz jeden X przy jednym kandydacie. Na karcie do rady jeden X przy jednym kandydacie z jednej listy. Więcej krzyżyków na karcie oznacza głos nieważny.',
+  ('h', 'Studiujesz w innym mieście?'),
+  'Głosowanie korespondencyjne i przez pełnomocnika przysługuje tylko osobom z niepełnosprawnością i 60+. Pozostali głosują osobiście, więc zaplanuj przyjazd do domu na ten weekend.',
+  'Ile osób z naszego rocznika pójdzie głosować, tyle będziemy się liczyć w tym mieście. Na kogo, to Twoja sprawa. Ważne, żebyś poszedł.',
+  ('a', 'Wyślij ten wpis komuś, kto głosuje pierwszy raz.'),
+ ],
+ 'src': [('Rozporządzenie Prezesa Rady Ministrów, Dz.U. 2026 poz. 1524 (kalendarz wyborczy)', 'https://dziennikustaw.gov.pl/DU/2026/1524'),
+         ('Państwowa Komisja Wyborcza', 'https://wybory.gov.pl/')],
+}, {
+ 'slug': 'codziennie-znika-6-osob', 'date': '2026-12-11', 'tag': 'Miasto',
+ 'title': 'Codziennie z Częstochowy znika 6 osób',
+ 'lead': 'W 2025 roku ubyło nas 2176. Od 2002 roku prawie 50 tysięcy. Ile osób z Twojego rocznika nadal tu mieszka?',
+ 'body': [
+  'Nie dosłownie. Ale według GUS w 2025 roku ubyło nas 2176. To prawie 6 osób dziennie, ponad 40 tygodniowo.',
+  'W 2002 roku było nas ponad 250 tysięcy. Dziś jest 201 tysięcy. Prawie 50 tysięcy ludzi mniej, tyle co spore miasto powiatowe.',
+  ('h', 'Nie uciekają od miasta'),
+  'Mam 21 lat i znam to z bliska. Wielu moich znajomych z rocznika mieszka dziś w Krakowie, Wrocławiu albo za granicą. Nikt z nich nie wyjechał, bo nie lubił Częstochowy. Wyjechali, bo tam była praca, mieszkanie na start i poczucie, że coś się dzieje.',
+  'Wiem, że według badania GUS faktycznie mieszka tu więcej osób, niż jest zameldowanych, ok. 225 tysięcy. Ale kierunek jest jeden i trwa od ponad dwudziestu lat.',
+  'W kampanii będzie dużo o tym, kto kogo odwołał i kto gdzie zasiadał. To ważne. Ale jeśli nowe władze nie zatrzymają młodych w mieście, za dziesięć lat nie będzie komu tu rządzić.',
+  ('q', 'Ja zostałem. I chcę, żeby za kilka lat zostawało nas więcej.'),
+  ('a', 'Ile osób z Twojego rocznika nadal mieszka w Częstochowie?'),
+ ],
+ 'src': [('GUS, Bank Danych Lokalnych: ludność Częstochowy, stan na 1.01.2026 (201 439) i 1.01.2025 (203 615); 2002: 250 862', 'https://bdl.stat.gov.pl/')],
+}, {
  'slug': 'leszczyna-stadion-rakowa', 'date': '2026-12-10', 'tag': 'Miasto',
  'title': 'Mówi, że stadion powstanie. W Sejmie głosowała przeciw',
  'lead': 'Izabela Leszczyna zapowiada stadion Rakowa. Sześć dni wcześniej głosowała przeciw 10 mln zł z budżetu państwa na jego projekt.',
@@ -99,7 +180,7 @@ for a in ART:
         elif b[0] == 'h': parts.append(f'<h2 style="margin: 12px 0 0; font-size: 30px; font-weight: 600; letter-spacing: -0.02em">{e(b[1])}</h2>')
         elif b[0] == 'q': parts.append(f'<blockquote style="margin: 8px 0; padding: 4px 0 4px 22px; border-left: 4px solid var(--accent)"><p style="margin: 0; font-size: 24px; line-height: 1.45; font-weight: 600">„{e(b[1])}”</p><p style="margin: 10px 0 0; {MONO}; color: var(--ink-muted)">Mikołaj Borawski</p></blockquote>')
         elif b[0] == 'a': parts.append(f'<p style="{P}; font-weight: 600; color: var(--accent)">{e(b[1])}</p>')
-    src = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in a['src'])
+    src = ''.join((f'<li><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' if u else f'<li>{e(t)}</li>') for t, u in a['src'])
     body = '\n    '.join(parts)
     open(os.path.join(SEC, a['slug'] + '.html'), 'w').write(f'''<section id="artykul" style="padding: 40px 64px 96px; display: flex; flex-direction: column; gap: 22px; max-width: 860px">
     <a href="/aktualnosci/" style="{MONO}; color: var(--ink-muted); text-decoration: none">← aktualności</a>
