@@ -8,6 +8,25 @@ OG = os.path.join(ROOT, 'public/og/aktualnosci'); os.makedirs(OG, exist_ok=True)
 SEC = os.path.join(ROOT, 'src/sections/aktualnosci'); os.makedirs(SEC, exist_ok=True)
 
 ART = [{
+ 'slug': 'stadion-na-kredyt', 'date': '2026-12-18', 'tag': 'Wybory',
+ 'title': 'Stadion na kredyt? Kto za niego zapłaci',
+ 'lead': 'Stadion dla Rakowa obiecuje każdy kandydat. W budżecie na 2027 są 2 mln zł na dokumentację, a koszt to 335–500 mln zł.',
+ 'body': [
+  'Stadion dla Rakowa obiecuje każdy kandydat. Mało kto mówi, kto za niego zapłaci.',
+  'W projekcie budżetu na 2027 rok są na stadion 2 mln zł, tylko na dokumentację. Według studium wykonalności z 2024 roku stadion na Elanexie z zagospodarowaniem terenu ma kosztować ok. 335 mln zł. W mediach pojawia się nawet 500 mln zł.',
+  ('h', 'Kredyty i obligacje'),
+  'Komisarz Łukasz Pabiś, dziś kandydat KO na prezydenta, przy prezentacji budżetu powiedział wprost, że bez instrumentów dłużnych się nie obejdzie: „kredyty”, a być może miejskie obligacje. Zapowiedział też, że najpierw przez dwa lata trzeba ustabilizować budżet.',
+  'Dług miasta ma na koniec 2027 roku wynieść 1,15 mld zł. Jeśli stadion powstanie w całości na kredyt, to według mojego wyliczenia dług wzrośnie o 30–40%.',
+  ('h', 'Trzy pytania'),
+  'Chcę stadionu w Częstochowie. Raków na to zasługuje. Ale przed 24 stycznia każdy kandydat, nie tylko Pabiś, powinien odpowiedzieć na trzy pytania.',
+  ('a', 'Ile, skąd i na ile lat długu?'),
+ ],
+ 'src': [('Radio Jura i czestochowskie24.pl: prezentacja projektu budżetu 2027 (kredyty, obligacje, stabilizacja finansów)', None),
+         ('Życie Częstochowy: studium wykonalności z 2024 r., ok. 335 mln zł', None),
+         ('gol24: szacunek 500 mln zł', None),
+         ('Wyliczenie własne: 335–500 mln zł wobec 1,15 mld zł długu na koniec 2027 r.', None),
+         ('Mówi, że stadion powstanie. W Sejmie głosowała przeciw (wpis z 10 grudnia)', '/aktualnosci/leszczyna-stadion-rakowa/')],
+}, {
  'slug': 'komisarz-i-kandydat', 'date': '2026-12-17', 'tag': 'Wybory',
  'title': 'Zawodnik i sędzia w jednej osobie',
  'lead': 'Komisarz Pabiś dopisuje do budżetu 9,6 mln zł na teatr, a pięć dni później jako kandydat chwali się, że je „wygospodarował”.',
