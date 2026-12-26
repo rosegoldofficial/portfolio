@@ -8,6 +8,80 @@ OG = os.path.join(ROOT, 'public/og/aktualnosci'); os.makedirs(OG, exist_ok=True)
 SEC = os.path.join(ROOT, 'src/sections/aktualnosci'); os.makedirs(SEC, exist_ok=True)
 
 ART = [{
+ 'slug': 'nocne-linie-81-84', 'date': '2026-12-23', 'tag': 'Miasto',
+ 'title': 'Zawiesili „do odwołania”. Nie wróciły',
+ 'lead': 'Weekendowe linie nocne 81, 82, 83 i 84 stanęły w marcu 2020 roku. Dziś w nocy jeździ tylko 80, wzdłuż trasy tramwaju.',
+ 'body': [
+  '20 marca 2020 roku zawieszono w Częstochowie weekendowe linie nocne 81, 82, 83 i 84. Miało to być „do odwołania”, na czas pandemii.',
+  'Pandemia minęła, a linie nie wróciły. Według rozkładu na grudzień 2026 w nocy jeździ jedna linia: 80, wzdłuż trasy tramwaju.',
+  'Kto mieszka poza tą trasą, ten po północy ma do wyboru taksówkę albo spacer. Dotyczy to studentów, osób pracujących na nocki i każdego, kto wraca późno z pociągu.',
+  ('a', 'Pytanie do wszystkich kandydatów na prezydenta: kiedy wrócą linie 81–84?'),
+ ],
+ 'src': [('czestochowskie24.pl: zawieszenie weekendowych linii nocnych (marzec 2020)', None), ('Rozkład jazdy MPK Częstochowa, grudzień 2026', None)],
+}, {
+ 'slug': 'czarzasty-przeprasza', 'date': '2026-12-22', 'tag': 'Wybory',
+ 'title': 'Czarzasty przyjechał przeprosić. Tylko za co?',
+ 'lead': 'Przeprosiny za utratę władzy, a potem „nowa twarz”: lider PPS, senator od 2019 roku i wieloletni dyrektor miejskiego szpitala.',
+ 'body': [
+  '„Przepraszam za wszystko to, co się zdarzyło i doprowadziło do tego, że Lewica straciła władzę” (cytat za Dziennikiem Zachodnim).',
+  'Nie za to, co działo się w mieście. Za to, że Lewica straciła władzę.',
+  'Przyznał jeszcze, że był kiedyś „bucem”, zarozumiałym i pewnym siebie. A potem pokazał „nową twarz”.',
+  ('h', 'Kto to jest?'),
+  'Wojciech Konieczny. Jeden z liderów Polskiej Partii Socjalistycznej. Senator Lewicy od 2019 roku. Od 2013 roku przez ponad 10 lat dyrektor Miejskiego Szpitala Zespolonego, czyli miejskiego szpitala za rządów Matyjaszczyka.',
+  'Na listach Lewicy do rady jest też Łukasz Kot, były wiceprezydent.',
+  'Pierwsze słowa kandydata w kampanii nie były skierowane do mieszkańców, tylko do tych, którzy doprowadzili do referendum: „Główny inicjator tego referendum już się z tego wycofuje”.',
+  '97% głosujących powiedziało „dość”. Lewica odpowiada partią socjalistyczną, marszałkiem z Warszawy i znanymi nazwiskami na listach.',
+  ('a', 'Tak wygląda „nowe otwarcie”. Ocenicie sami 24 stycznia.'),
+ ],
+ 'src': [('Dziennik Zachodni i Nasze Miasto: wizyta Włodzimierza Czarzastego i przedstawienie kandydata Lewicy (22.12.2026)', None), ('Interia: wyniki referendum, 97% za odwołaniem', 'https://wydarzenia.interia.pl/slaskie/news-wybrano-komisarza-czestochowy-jest-decyzja-premiera,nId,23569241')],
+}, {
+ 'slug': 'zostac-czy-wyjechac', 'date': '2026-12-22', 'tag': 'Młodzi',
+ 'title': 'Zostać czy wyjechać? Policzyłem',
+ 'lead': 'W Krakowie zarobisz na rękę o 1 391 zł więcej niż w Częstochowie. Po opłaceniu najmu zostaje tylko 283 zł więcej.',
+ 'body': [
+  'W Krakowie zarobisz na rękę o 1 391 zł więcej niż w Częstochowie. Po opłaceniu najmu zostanie Ci tylko 283 zł więcej.',
+  'Policzyłem to na medianach pensji z GUS i średnich czynszach z ogłoszeń. Po opłaceniu najmu zostaje: w Częstochowie 3 080 zł, w Krakowie 3 363 zł, a w Katowicach 3 438 zł. W Katowicach zostaje więc nawet więcej niż w Krakowie.',
+  ('h', 'Nie tylko pensje'),
+  'Czyli młodzi nie wyjeżdżają stąd tylko dla pieniędzy. Wyjeżdżają po pracę z perspektywami, ludzi i życie po 18:00. Tego Częstochowie brakuje bardziej niż wyższych pensji.',
+  ('a', 'Co by Cię tu zatrzymało?'),
+ ],
+ 'src': [('GUS: mediany wynagrodzeń, czerwiec 2026 (Częstochowa ok. 5 136 zł netto, Kraków 6 527 zł, Katowice ok. 5 838 zł)', None), ('Otodom: średnie czynsze najmu, grudzień 2026 (Częstochowa 2 056 zł, Kraków 3 164 zł, Katowice 2 400 zł)', None), ('Wyliczenia własne', None)],
+}, {
+ 'slug': '39-pensji-za-kawalerke', 'date': '2026-12-21', 'tag': 'Młodzi',
+ 'title': '39 pensji za kawalerkę',
+ 'lead': 'Tyle kosztuje kawalerka w Częstochowie, jeśli odkładasz całą wypłatę. Średni czynsz to 40% połowy pensji.',
+ 'body': [
+  '39 pensji. Tyle kosztuje kawalerka w Częstochowie, jeśli odkładasz całą wypłatę i nie wydajesz ani złotówki na życie.',
+  'Kawalerka kosztuje u nas średnio ok. 200 tys. zł. Połowa pracujących zarabia mniej niż ok. 5 136 zł na rękę. To ponad 3 lata pracy na sam zakup, a w praktyce dużo dłużej.',
+  'Jeśli wynajmujesz, średni czynsz to 2 056 zł. To 40% takiej pensji, jeszcze przed prądem, jedzeniem i dojazdami.',
+  ('a', 'Mieszkanie na start to dla mnie jeden z najważniejszych tematów przed 24 stycznia. Ile płacisz za najem? Napisz mi, zbieram te dane.'),
+ ],
+ 'src': [('GUS: mediana wynagrodzeń w Częstochowie, czerwiec 2026 (7 050 zł brutto)', None), ('tabelaofert.pl: średnia cena kawalerki, czerwiec 2026 (199 999 zł)', None), ('Otodom: średni czynsz, 172 oferty (13.12.2026)', None), ('Wyliczenia własne', None)],
+}, {
+ 'slug': 'tvp-3-lata', 'date': '2026-12-20', 'tag': 'Media',
+ 'title': 'Trzy lata od wyłączenia TVP Info',
+ 'lead': '20 grudnia 2023 roku zgasł sygnał TVP Info, a zamiast regionalnych TVP3 poleciała Dwójka. Według KRRiT kanał stracił ponad 70% widzów.',
+ 'body': [
+  '20 grudnia 2023, przed południem. W TVP1 leci Agrobiznes. Nagle program się urywa, a na antenie pojawia się dawna redakcja informacyjna. Chwilę później obraz znika.',
+  'Dzień wcześniej minister kultury odwołał zarządy TVP, Polskiego Radia i PAP. 20 grudnia o 11:18 zgasł sygnał TVP Info. Zamiast regionalnych TVP3, także tej, którą oglądamy w Częstochowie, poleciała Dwójka. TVP Info wróciło po 9 dniach.',
+  'Mijają 3 lata. Według KRRiT do końca 2024 roku TVP Info straciło ponad 70% widzów.',
+  ('a', 'Media publiczne miały być dla wszystkich. Są?'),
+ ],
+ 'src': [('Krajowa Rada Radiofonii i Telewizji: dane o oglądalności TVP Info za 2024 rok', None)],
+}, {
+ 'slug': 'odpolitycznienie-rad-nadzorczych', 'date': '2026-12-19', 'tag': 'Miasto',
+ 'title': '„Odpolitycznienie” według komisarza',
+ 'lead': 'Rady nadzorcze spółek miejskich będą mniejsze: 22 miejsca zamiast 35. Ale w MPK byłego wiceprezydenta zastąpił polityk Platformy z innego miasta.',
+ 'body': [
+  'Urząd Miasta pisze, że celem zmian w spółkach miejskich jest „odpolitycznienie ich organów”. Sprawdziłem, kto trafił do rad nadzorczych.',
+  'Najpierw uczciwie: komisarz zmniejsza rady nadzorcze. W siedmiu spółkach z 35 miejsc zostaną 22, a według jego wyliczeń da to ok. 814 tys. zł oszczędności rocznie. To dobra decyzja i mówię to wprost.',
+  ('h', 'Jednego polityka zastąpił drugi'),
+  'Ale 9 grudnia w radzie nadzorczej MPK byłego wiceprezydenta Łukasza Kota zastąpił Bartosz Karcz. To przewodniczący Rady Miejskiej w Świętochłowicach, który w 2024 roku startował tam na prezydenta z ramienia Platformy. Wcześniej zasiadał w radzie nadzorczej Hali Sportowej Częstochowa.',
+  'Czyli jednego polityka zastąpił drugi, tym razem z Platformy i z innego miasta. Trudno to nazwać odpolitycznieniem.',
+  ('a', 'Proponuję prostą zasadę: jawny nabór do rad nadzorczych i jasne kryteria zamiast legitymacji partyjnej. Każdy kandydat na prezydenta powinien to obiecać przed 24 stycznia.'),
+ ],
+ 'src': [('Życie Częstochowy, wCzestochowie.pl, portalsamorzadowy.pl, swiony.pl', None), ('BIP Urzędu Miasta Świętochłowice', None), ('Kot wyleciał z rady MPK. I nie on jeden (wpis z 10 grudnia)', '/aktualnosci/czystka-w-radach-spolek-miejskich/')],
+}, {
  'slug': 'stadion-na-kredyt', 'date': '2026-12-18', 'tag': 'Wybory',
  'title': 'Stadion na kredyt? Kto za niego zapłaci',
  'lead': 'Stadion dla Rakowa obiecuje każdy kandydat. W budżecie na 2027 są 2 mln zł na dokumentację, a koszt to 335–500 mln zł.',
